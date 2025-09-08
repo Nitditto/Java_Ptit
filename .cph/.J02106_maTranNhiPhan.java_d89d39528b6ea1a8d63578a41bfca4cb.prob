@@ -1,0 +1,1 @@
+{"name":"Local: J02106_maTranNhiPhan","url":"d:\\CODING\\Java\\J02106_maTranNhiPhan.java","tests":[{"id":1757337407457,"input":"3\n1 1 0\n1 1 1\n1 0 0","output":"2\n1 0 0\n0 1 1"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CODING\\Java\\J02106_maTranNhiPhan.java","group":"local","local":true}
