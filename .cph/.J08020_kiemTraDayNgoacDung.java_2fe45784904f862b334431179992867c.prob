@@ -1,0 +1,1 @@
+{"name":"Local: J08020_kiemTraDayNgoacDung","url":"d:\\CODING\\Java\\J08020_kiemTraDayNgoacDung.java","tests":[{"id":1760197181757,"input":"2\n\n[()]{}{[()()]()}\n\n[(])","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CODING\\Java\\J08020_kiemTraDayNgoacDung.java","group":"local","local":true}

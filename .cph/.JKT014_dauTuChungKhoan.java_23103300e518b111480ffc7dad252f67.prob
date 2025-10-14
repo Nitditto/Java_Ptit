@@ -1,0 +1,1 @@
+{"name":"Local: JKT014_dauTuChungKhoan","url":"d:\\CODING\\Java\\JKT014_dauTuChungKhoan.java","tests":[{"id":1760370613758,"input":"1\n8\n100 80 60 70 60 75 85 105","output":"1 1 1 2 1 4 6"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CODING\\Java\\JKT014_dauTuChungKhoan.java","group":"local","local":true}
